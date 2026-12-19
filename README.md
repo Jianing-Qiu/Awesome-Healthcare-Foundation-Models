@@ -275,6 +275,7 @@ Training Regime and Better Alignment to Human Preferences [[Paper]](https://arxi
 
 ### Healthcare Domain
 
+- MedGemma: A collection of open multimodal medical models (4B and 27B) for medical text and image understanding [[Paper]](https://arxiv.org/abs/2507.05201) [[Model]](https://huggingface.co/google/medgemma-4b-it)
 - The application of multimodal large language models in medicine [[Paper]](https://www.thelancet.com/journals/lanwpc/article/PIIS2666-6065(24)00042-7/fulltext)
 - Foundation models: the future of surgical artificial intelligence? [[Paper]](https://academic.oup.com/bjs/article/111/4/znae090/7656455)
 - Bootstrapping Large Language Models for Radiology Report Generation [[Paper]](https://ojs.aaai.org/index.php/AAAI/article/view/29826)[[Code]](https://github.com/synlp/R2-LLM)
