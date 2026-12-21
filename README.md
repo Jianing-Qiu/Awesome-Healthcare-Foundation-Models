@@ -431,6 +431,7 @@ Note that some of the following models were not targeted at healthcare applicati
   - [Apex Metabolic Fuel Calculator](https://www.apexbody.site/p/apex-metabolic-fuel-calculator.html): AI-based bio-energetics and calorie precision tool.
   - [Apex Bio-Age Test](https://www.apexbody.site/p/apex-bio-age-test-discover-your-real_4.html): Cellular aging and biomarker analysis tool.
   - [Apex Body Composition Lab](https://www.apexbody.site/p/apex-body-composition-lab.html): Advanced biometric data modeling for body composition.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com): Open 15-language health informatics directory (8 live web editions + 7 export locales), 16 free browser-private WHO Asia-Pacific clinical calculators, 5 `SKILL.md` clinical/nutrition agent skills, and zero-auth Remote MCP server (`https://healthvietnam.com/mcp`) [[Web]](https://healthvietnam.com/en/tools) [[Code]](https://github.com/healthvietnam/healthvietnam.com)
 
 ### Medical Education
 
