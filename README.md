@@ -292,6 +292,7 @@ Training Regime and Better Alignment to Human Preferences [[Paper]](https://arxi
 - PubMedCLIP: How Much Does CLIP Benefit Visual Question Answering in the Medical Domain? [[Paper]](https://aclanthology.org/2023.findings-eacl.88/)
 - SurgVLP: Learning Multi-modal Representations by Watching Hundreds of Surgical Video Lectures[[Paper]](https://arxiv.org/abs/2307.15220) [[Code]](https://github.com/CAMMA-public/SurgVLP)
 - Frontiers in intelligent colonoscopy [[Paper]](https://arxiv.org/abs/2410.17241) [[Code]](https://github.com/ai4colonoscopy/IntelliScope)
+- MedClaw: Heuristic Agent Harness for Long-Horizon Surgical Video Reasoning [[Paper]](https://arxiv.org/abs/2608.14015) [[Project]](https://fyycs.github.io/medclaw/)
 
 ### General Domain
 
